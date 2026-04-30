@@ -44,8 +44,8 @@ Se a peça não atender a **algum** dos critérios, ela é reprovada — e o sis
 
 1. Clone o repositório (ou baixe o arquivo `sistema_pecas.py`):
    ```bash
-   git clone https://github.com/SEU-USUARIO/sistema-gestao-pecas.git
-   cd sistema-gestao-pecas
+   git clone https://github.com/leandroishihara/gestao-pecas.git
+   cd gestao-pecas
    ```
 2. Execute o programa:
    ```bash
